@@ -1,2 +1,4 @@
-teste 1
-teste 2
+_[[ Versão em Português|Inicio]]_
+
+---
++ [[Admin Manual|IPT2ManualNotes.wiki]]
