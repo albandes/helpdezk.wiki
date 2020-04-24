@@ -7,7 +7,7 @@
   + [[Getting Authorization|API.get-authorization]]
   + [[Getting User Information|API.get-user-information]]
   + [[Getting Requests|API.get-requests]]
-  
+  + [[Getting Areas|API.get-area]]
 ---
 
 # Introduction
