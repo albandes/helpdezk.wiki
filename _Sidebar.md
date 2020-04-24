@@ -5,4 +5,4 @@ _[[ Versão em Português|Inicio]]_
   + [[Table of Contents|API.wiki#table-of-contents]]
   + [[Getting Authorization|API.get-authorization]]
   + [[Getting User Information|API.get-user-information]]
-  + [[Getting Requests|API.wiki#requests]]
+  + [[Getting Requests|API.get-requests]]
