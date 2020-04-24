@@ -4,9 +4,9 @@
 
 # Table of Contents
 + [[Introduction|API.wiki#introduction]]
-  + [[Getting authorization|API.wiki.wiki#getting-authorization]]
-  + [[Getting User Information|API.wiki.wiki#user-information]]
-
+  + [[Getting Authorization|API.get-authorization]]
+  + [[Getting User Information|API.get-user-information]]
+  + [[Getting Requests|API.get-requests]]
 
 ---
 
