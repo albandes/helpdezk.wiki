@@ -1,0 +1,74 @@
+# Get token based in user credentials
+
+**/api/auth/login**
+----
+  Returns Autentication Token.
+
+* **URL**
+
+  http://helpdezk_url/api/auth/login
+
+* **Method:**
+
+  `POST`
+  
+*  **URL Params**
+
+   **Required:**
+ 
+    Param | Description| Type
+    ------------ | ------------- | --------
+    login | User login  | string
+    password | User password  | string
+
+* **Data Params**
+
+  None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** 
+    Param | Description| Type
+    ------------ | ------------- | --------
+    token| Authorization token  | string
+    name | User name  | string
+    license | License (if used)  | string
+
+    Example:
+
+    ```json
+    {
+    "result": {
+           "success": {
+                   "token": "5525975961f51a39c0679aa2",
+                   "name": "Cláudio Pereira da Silva",
+                   "license": 200701006
+                     }
+             }
+    }
+    ```
+    
+
+* **Error Response:**
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** 
+    ```json5
+    {
+        "result": {
+            "error": "Error message."
+        }
+    }
+    ```
+
+    Example:
+
+    ```json5
+    {
+        "result": {
+            "error": "Username and password must be informed."
+        }
+    }
+    ```
+  
