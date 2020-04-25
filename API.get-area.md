@@ -2,7 +2,7 @@
 
 **/api/core/area**
 ----
-  Returns user information.
+  Returns area information, for use in combo box, for example.
 
 * **URL**
 
@@ -27,11 +27,13 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** 
+    **Content:**
+     
     Param | Description| Type
     ------------ | ------------- | --------
     id| Area ID  | int
     name | Area name | string
+    default | Selected by default | bool
 
     Example:
 
@@ -39,16 +41,19 @@
     {
         "result": [
             {
-                "id": "6",
-                "name": "Network Infrastructure"
+                "id": "1",
+                "name": "Link Internet",
+                "default": "1"
             },
             {
                 "id": "2",
-                "name": "Digital Marketing"
+                "name": "Office Domain",
+                "default": "0"
             },
             {
                 "id": "9",
-                "name": "IT Support"
+                "name": "Wifi Access point",
+                "default": "0"
             }
         ]
     }
