@@ -24,21 +24,35 @@
 
     Param | Description| Type
     ------------ | ------------- | --------
-    token | Authentication token  | string
     idStatus | Request Status ["ALL" to all status] | string
     page | Page Number  | string
     sortName | Name to sort  | string
     sortOrder | Order to sort [ASC or DESC]  | string
     limit | Page limit  | int
 
-* **Data Params**
+    **Status**
+        
+    Status | Description
+    --- | --------- 
+    ALL | All Status
+    1 |  New
+    2 | Repassed
+    3 | On Attendance
+    4 | Waiting for Approval
+    5 | Finished
+    6 | Rejected
+    11 | Canceled by user
+   
+   Observation: 
+   More than one status, separate with a comma. Example: 2,6,11
+       
 
-  None
 
 * **Success Response:**
 
   * **Code:** 200 <br />
     **Content:** 
+    
     Param | Description| Type
     ------------ | ------------- | --------
     page| Page number  | int

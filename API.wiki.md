@@ -12,6 +12,7 @@
   + [[Getting Item|API.get-item]]
   + [[Getting Service|API.get-service]]  
   + [[Getting Reason|API.get-reason]]
+  + [[Create a new note in a ticket|API.add-note]]
 ---
 
 # Introduction
