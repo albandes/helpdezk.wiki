@@ -1,4 +1,4 @@
-# Get all requests 
+# Create a new note
 
 **/api/user/addnote**
 ----
