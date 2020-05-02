@@ -26,7 +26,7 @@
 
     Param | Description| Type
     ------------ | ------------- | --------
-    attachment[] | Array eith attachs| array
+    attachment[] | Array with attachs| array
 
 
 * **Success Response:**
@@ -38,9 +38,13 @@
 
     ```json
     {
-        "result": {
-            "success": "Note inserted successfuly."
+    "result": {
+        "success": {
+            "coderequest": "202005000010",
+            "expire": "05/05/2020 07:58 AM",
+            "incharge": "Comercial"
         }
+    }
     }
     ```
     
@@ -62,7 +66,7 @@
     ```json5
     {
         "result": {
-            "error": "Request not exist."
+            "error": "Area ID not found."
         }
     }
     ```

@@ -47,7 +47,6 @@
     ```json
     {
         "result": {
-            "success": {
                 "id": "1061",
                 "name": "Demo Operator",
                 "email": "demo@helpdezk.cc",
@@ -59,7 +58,6 @@
                 "state": "Florida",
                 "state_abbr": "FL",
                 "country": "United States"
-            }
         }
     }
     ```

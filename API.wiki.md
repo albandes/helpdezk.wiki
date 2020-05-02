@@ -13,6 +13,7 @@
   + [[Getting Service|API.get-service]]  
   + [[Getting Reason|API.get-reason]]
   + [[Getting Request by ID |API.get-request-by-id]]    
+  + [[Create a new ticket|API.add-ticket]]
   + [[Create a new note in a ticket|API.add-note]]
 ---
 

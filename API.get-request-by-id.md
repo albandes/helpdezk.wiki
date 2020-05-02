@@ -65,9 +65,9 @@
                 "status": "7 - Atendida ",
                 "idstatus": "5",
                 "entry_date": "02/04/2020 11:10 AM",
-                "in_charge": "RogÃ©rio da Costa Albandes",
-                "subject": "Erro ao mandar mensagens pelo Help",
-                "description": "Bom dia,ao tentar escrever nova mensagem via Help para emails cadastrados em lista, as informações de seleção estão apagadas da tela, não permitindo a visualização das categorias de email listadas. Está explicitado em anexo.Agradeço.Att,Comunicação",
+                "in_charge": "Rogério Albandes",
+                "subject": "Error sending messages",
+                "description": "Good morning, when trying to write a new message via Help for emails ...",
                 "idperson": "768",
                 "possibletoreopen": "1",
                 "notes": [
@@ -104,9 +104,9 @@
                         "flag_opened": "0"
                     },
                     {
-                        "note_description": "Olá.Problema resolvido !Abs",
+                        "note_description": "Hello. Solved ! Regards",
                         "idperson": "18",
-                        "person_name": "Rogério da Costa Albandes",
+                        "person_name": "Rogério Albandes",
                         "ip_address": "181.220.0.209",
                         "date": "2020-02-04 11:45:43",
                         "date_fmtd": "02/04/2020 11:45 AM",
@@ -122,7 +122,7 @@
                     {
                         "note_description": "Solicitação Assumida",
                         "idperson": "18",
-                        "person_name": "Rogério da Costa Albandes",
+                        "person_name": "Rogério Albandes",
                         "ip_address": "181.220.0.209",
                         "date": "2020-02-04 11:44:49",
                         "date_fmtd": "02/04/2020 11:44 AM",
@@ -136,7 +136,7 @@
                         "flag_opened": "0"
                     },
                     {
-                        "note_description": "Solicitação Repassada para atendente Rogério da Costa Albandes",
+                        "note_description": "Solicitação Repassada para atendente Rogério Albandes",
                         "idperson": "15",
                         "person_name": "Roger Garcia Mendes",
                         "ip_address": "181.220.0.209",
@@ -168,7 +168,54 @@
                         "flag_opened": "0"
                     }
                 ],
-                "evaluate": []
+                "evaluate": [
+                  {
+                    "question": "Do you approve the operators attendance?",
+                    "answers": [
+                        {
+                            "value": "A",
+                            "name": "Yes.",
+                            "icon": null,
+                            "checked": 1
+                        },
+                        {
+                            "value": "N",
+                            "name": "No.",
+                            "icon": null,
+                            "checked": 0
+                        },
+                        {
+                            "value": "O",
+                            "name": "Yes, with observation.",
+                            "icon": null,
+                            "checked": 0
+                        }
+                    ]
+                  },
+                  {
+                    "question": "How would you rate the service provided by the analyst(s): ",
+                    "answers": [
+                        {
+                            "value": "2",
+                            "name": "Regular",
+                            "icon": "http://localhost/erick/app/uploads/icons/ico_regular.gif",
+                            "checked": "0"
+                        },
+                        {
+                            "value": "3",
+                            "name": "Good",
+                            "icon": "http://localhost/erick/app/uploads/icons/ico_bom.gif",
+                            "checked": "0"
+                        },
+                        {
+                            "value": "4",
+                            "name": "Great",
+                            "icon": "http://localhost/erick/app/uploads/icons/ico_otimo.gif",
+                            "checked": "0"
+                        }
+                    ] 
+                  }
+               ]
             }
         }
     ```
