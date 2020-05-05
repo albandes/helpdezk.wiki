@@ -61,6 +61,7 @@
     total_records| Total records in query| int
     records| Object containing requests | Object
     code_request|  Request ID | int
+    status | Status name | string
     entry_date| Registration date | date
     subject| Request Subject | string
     expire_date| Deadline for attendance| date
@@ -80,6 +81,7 @@
           "records": [
             {
               "code_request": "202004000006",
+              "status": "Awaiting Service",
               "entry_date": "2020-04-22 10:30:00",
               "subject": "Make menu config.",
               "expire_date": "04/24/2020 10:30 AM",
@@ -87,6 +89,7 @@
             },
             {
               "code_request": "202004000002",
+              "status": "Awaiting Service",
               "entry_date": "2020-04-08 11:35:00",
               "subject": "Printer network error.",
               "expire_date": "04/10/2020 11:35 AM",
