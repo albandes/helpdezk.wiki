@@ -1,5 +1,6 @@
+<!--
 _[[ Versão em Português|Inicio]]_
-
+-->
 ---
 + [[API Manual|API.wiki]]
   + [[Table of Contents|API.wiki#table-of-contents]]
@@ -17,3 +18,5 @@ _[[ Versão em Português|Inicio]]_
   + [[Lost Password|API.get-lost-password]]
   + [[Change Password|API.post-change-password]]
   
++ [[HelpDEZk Utils|UTILS.wiki]]  
+  + [[Automatically updating|UTILS.git-webhook]]  
