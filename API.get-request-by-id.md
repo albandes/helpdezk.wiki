@@ -30,6 +30,7 @@
     Param | Description| Type
     ------------ | ------------- | --------
     code| Ticket ID  | int
+    code_fmt | Formated ticket code | string
     status| Status name  | string
     idstatus| Status ID | int
     entry_date| Registration date| date
@@ -37,7 +38,21 @@
     subject|  Ticket subject | string
     description| Ticket description | text
     idperson| ID of the person linked to the token | int
+    person_name | Person name who recorded the note | string
     possibletoreopen| its possible to reopen the ticket | bool
+    idarea | Area ID| int
+    area_name | Area name | string
+    idtype | Type ID | int
+    type_name | Type name | string
+    iditem | Item ID | int
+    item_name | Item name | string
+    idservice | Service ID | int
+    service_name | Service name | string
+    idreason | Reason ID | int
+    reason_name | Reason name | string   
+    attachments | Ticket attachments | object
+    filename | Name of file | string
+    attach_url | Url of attachment | string
     notes| Ticket notes| object
     note_description | Note description | text
     idperson | Person ID who recorded the note | int
@@ -55,6 +70,9 @@
     callback | Callback call | bool
     hour_type | Hour type | string
     flag_opened | Read | bool
+    attachments| Note attachment| object
+    filename | Name of note file attached | string
+    attach_url | Url of note attachment | string    
     
     Example:
 
@@ -62,6 +80,7 @@
         {
             "result": {
                 "code": "202002000007",
+                "code_fmt": "2020-02.000007",
                 "status": "7 - Atendida ",
                 "idstatus": "5",
                 "entry_date": "02/04/2020 11:10 AM",
@@ -69,7 +88,28 @@
                 "subject": "Error sending messages",
                 "description": "Good morning, when trying to write a new message via Help for emails ...",
                 "idperson": "768",
+                "person_name": "Demo User",
                 "possibletoreopen": "1",
+                "idarea": "60",
+                "area_name": "IT - BACKOFFICE",
+                "idtype": "143",
+                "type_name": "Helpdesk",
+                "iditem": "231",
+                "item_name": "Send emails by cron",
+                "idservice": "856",
+                "service_name": "Doubt about the use of the method.",
+                "idreason": "40",
+                "reason_name": "Not in the manual.",
+                "attachments": [
+                    {
+                          "filename": "2020-02-21_180951.png",
+                          "attach_url": "http://ratify.helpdezk.cc/app/uploads/helpdezk/attachments/1.png"
+                    },
+                    {
+                         "filename": "php.jpg",
+                         "attach_url": "http://ratify.helpdezk.cc/app/uploads/helpdezk/attachments/2.jpg"
+                    }
+                    ],
                 "notes": [
                     {
                         "note_description": "Solicitação Encerrada",
@@ -85,7 +125,8 @@
                         "finish_hour": "",
                         "callback": "0",
                         "hour_type": "0",
-                        "flag_opened": "0"
+                        "flag_opened": "0",
+                        "attachments": []  
                     },
                     {
                         "note_description": "Aguardando aprovação do usuário",
@@ -101,7 +142,8 @@
                         "finish_hour": "0",
                         "callback": "0",
                         "hour_type": "0",
-                        "flag_opened": "0"
+                        "flag_opened": "1",
+                        "attachments": []  
                     },
                     {
                         "note_description": "Hello. Solved ! Regards",
@@ -117,7 +159,8 @@
                         "finish_hour": "11:45:42",
                         "callback": "0",
                         "hour_type": "0",
-                        "flag_opened": "0"
+                        "flag_opened": "1",
+                        "attachments": []
                     },
                     {
                         "note_description": "Solicitação Assumida",
@@ -133,7 +176,21 @@
                         "finish_hour": "0",
                         "callback": "0",
                         "hour_type": "0",
-                        "flag_opened": "0"
+                        "flag_opened": "1",
+                        "attachments": [
+                            {
+                                "filename": "eletricpan-on.png",
+                                "attach_url": "http://ratify.helpdezk.cc/app/uploads/helpdezk/noteattachments/4.png"
+                            },
+                            {
+                                "filename": "radiator-on.png",
+                                "attach_url": "http://ratify.helpdezk.cc/app/uploads/helpdezk/noteattachments/5.png"
+                            },
+                            {
+                                "filename": "iot-cisco.png",
+                                "attach_url": "http://ratify.helpdezk.cc/app/uploads/helpdezk/noteattachments/3.png"
+                           }
+                           ]
                     },
                     {
                         "note_description": "Solicitação Repassada para atendente Rogério Albandes",
@@ -149,7 +206,8 @@
                         "finish_hour": "0",
                         "callback": "0",
                         "hour_type": "0",
-                        "flag_opened": "0"
+                        "flag_opened": "1",
+                        "attachments": []
                     },
                     {
                         "note_description": "Solicitação Cadastrada",
