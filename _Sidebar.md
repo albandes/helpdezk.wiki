@@ -17,6 +17,7 @@ _[[ Versão em Português|Inicio]]_
   + [[Create a new note in a ticket|API.post-add-note]] 
   + [[Lost Password|API.get-lost-password]]
   + [[Change Password|API.post-change-password]]
+  + [[Get Vocabulary|API.get-vocabulary]]
   
 + [[HelpDEZk Utils|UTILS.wiki]]  
   + [[Automatically updating|UTILS.git-webhook]]  
