@@ -20,7 +20,7 @@
     ------------ | ------------- | --------
     locale | Locale identifier  | string
     fields | Defines the type of query  | string
-    vocabulary[] | Array with vocabulary label| array
+    vocabulary | Json object with vocabulary label| object
     
     **Fields options:**
 
@@ -28,19 +28,16 @@
     ------------ | ------------- 
     all | Returns all vocabulary  
     wildcard | search´s wildcard character   
-    array | Array with vocabulary labels 
+    array | Array with vocabulary labels
     
     **Usage example **
         
     fields | vocabulary
     --- | --------- 
     all | Empty
-    wildcard |  ['APP%']
-    array | ["Tck_title","Template_edit","Thursday"]
-      
-   
-   Observation: 
-   Array with double quotes. 
+    wildcard |  {"vocabulary":[{"smarty_tag":"APP_%"},{"smarty_tag":"Alert_%"}]}
+    object | {"vocabulary":[{"smarty_tag":"Tck_title"},{"smarty_tag":"Template_edit"}]}
+    
 
 
 * **Success Response:**

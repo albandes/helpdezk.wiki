@@ -34,6 +34,21 @@
     Param | Description| Type
     ------------ | ------------- | --------
     attachment[] | Array with attachs| array
+    base64 | Base64 attachs | object
+    
+    * **base64 Object Example:**
+    ```json
+    {
+    	"0": {
+    		"base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA... ",
+    		"name": "teste.jpg"
+    	},
+    	"1": {
+    		"base64": "data:image/png;base64,/9j/4AAQSkZJRgABA... ",
+    		"name": "image.png"
+    	}
+    }
+    ```    
 
 
 * **Success Response:**

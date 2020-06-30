@@ -34,6 +34,8 @@
     ------------ | ------------- | --------
     token| Authorization token  | string
     name | User name  | string
+    idtype | Type user id | int
+    typename | Type user name | string
     license | License (if used)  | string
 
     Example:
@@ -44,6 +46,8 @@
            "success": {
                    "token": "5525975961f51a39c0679aa2",
                    "name": "Cláudio Pereira da Silva",
+                   "idtype": "2",
+                   "typename": "user",
                    "license": 200701006
                      }
              }
