@@ -39,14 +39,16 @@
     * **base64 Object Example:**
     ```json
     {
-    	"0": {
-    		"base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABA... ",
-    		"name": "teste.jpg"
-    	},
-    	"1": {
-    		"base64": "data:image/png;base64,/9j/4AAQSkZJRgABA... ",
-    		"name": "image.png"
-    	}
+      "attach": [
+        {
+          "base64": "data:application/pdf;base64,JVBER ... FT0YK",
+          "filename": "comprovante.pdf"
+        },
+        {
+          "base64": "data:image/png;base64,iVBORw ... 0KJggg==",
+          "filename": "foto_1.png"
+        }
+      ]
     }
     ```    
 
