@@ -79,201 +79,203 @@
     ```json
         {
             "result": {
-                "code": "202002000007",
-                "code_fmt": "2020-02.000007",
-                "status": "7 - Atendida ",
-                "idstatus": "5",
-                "entry_date": "02/04/2020 11:10 AM",
-                "in_charge": "Rogério Albandes",
-                "subject": "Error sending messages",
-                "description": "Good morning, when trying to write a new message via Help for emails ...",
-                "idperson": "768",
-                "person_name": "Demo User",
-                "possibletoreopen": "1",
-                "idarea": "60",
-                "area_name": "IT - BACKOFFICE",
-                "idtype": "143",
-                "type_name": "Helpdesk",
-                "iditem": "231",
-                "item_name": "Send emails by cron",
-                "idservice": "856",
-                "service_name": "Doubt about the use of the method.",
-                "idreason": "40",
-                "reason_name": "Not in the manual.",
-                "attachments": [
-                    {
-                          "filename": "2020-02-21_180951.png",
-                          "attach_url": "http://ratify.helpdezk.cc/app/uploads/helpdezk/attachments/1.png"
-                    },
-                    {
-                         "filename": "php.jpg",
-                         "attach_url": "http://ratify.helpdezk.cc/app/uploads/helpdezk/attachments/2.jpg"
-                    }
+                "success": {
+                    "code": "202002000007",
+                    "code_fmt": "2020-02.000007",
+                    "status": "7 - Atendida ",
+                    "idstatus": "5",
+                    "entry_date": "02/04/2020 11:10 AM",
+                    "in_charge": "Rogério Albandes",
+                    "subject": "Error sending messages",
+                    "description": "Good morning, when trying to write a new message via Help for emails ...",
+                    "idperson": "768",
+                    "person_name": "Demo User",
+                    "possibletoreopen": "1",
+                    "idarea": "60",
+                    "area_name": "IT - BACKOFFICE",
+                    "idtype": "143",
+                    "type_name": "Helpdesk",
+                    "iditem": "231",
+                    "item_name": "Send emails by cron",
+                    "idservice": "856",
+                    "service_name": "Doubt about the use of the method.",
+                    "idreason": "40",
+                    "reason_name": "Not in the manual.",
+                    "attachments": [
+                        {
+                              "filename": "2020-02-21_180951.png",
+                              "attach_url": "http://ratify.helpdezk.cc/app/uploads/helpdezk/attachments/1.png"
+                        },
+                        {
+                             "filename": "php.jpg",
+                             "attach_url": "http://ratify.helpdezk.cc/app/uploads/helpdezk/attachments/2.jpg"
+                        }
+                        ],
+                    "notes": [
+                        {
+                            "note_description": "Solicitação Encerrada",
+                            "idperson": "768",
+                            "person_name": "Comunicação ",
+                            "ip_address": "181.220.0.209",
+                            "date": "2020-02-11 15:33:34",
+                            "date_fmtd": "02/11/2020 03:33 PM",
+                            "execution_date": "00/00/0000",
+                            "service_time": "0",
+                            "service_time_fmtd": null,
+                            "start_hour": "",
+                            "finish_hour": "",
+                            "callback": "0",
+                            "hour_type": "0",
+                            "flag_opened": "0",
+                            "attachments": []  
+                        },
+                        {
+                            "note_description": "Aguardando aprovação do usuário",
+                            "idperson": "18",
+                            "person_name": "Rogério da Costa Albandes",
+                            "ip_address": "181.220.0.209",
+                            "date": "2020-02-04 11:46:42",
+                            "date_fmtd": "02/04/2020 11:46 AM",
+                            "execution_date": "00/00/0000",
+                            "service_time": "0",
+                            "service_time_fmtd": "00h 00min 00s",
+                            "start_hour": "0",
+                            "finish_hour": "0",
+                            "callback": "0",
+                            "hour_type": "0",
+                            "flag_opened": "1",
+                            "attachments": []  
+                        },
+                        {
+                            "note_description": "Hello. Solved ! Regards",
+                            "idperson": "18",
+                            "person_name": "Rogério Albandes",
+                            "ip_address": "181.220.0.209",
+                            "date": "2020-02-04 11:45:43",
+                            "date_fmtd": "02/04/2020 11:45 AM",
+                            "execution_date": "02/04/2020",
+                            "service_time": "0.6",
+                            "service_time_fmtd": "00h 00min 36s",
+                            "start_hour": "11:45:06",
+                            "finish_hour": "11:45:42",
+                            "callback": "0",
+                            "hour_type": "0",
+                            "flag_opened": "1",
+                            "attachments": []
+                        },
+                        {
+                            "note_description": "Solicitação Assumida",
+                            "idperson": "18",
+                            "person_name": "Rogério Albandes",
+                            "ip_address": "181.220.0.209",
+                            "date": "2020-02-04 11:44:49",
+                            "date_fmtd": "02/04/2020 11:44 AM",
+                            "execution_date": "00/00/0000",
+                            "service_time": "0",
+                            "service_time_fmtd": "00h 00min 00s",
+                            "start_hour": "0",
+                            "finish_hour": "0",
+                            "callback": "0",
+                            "hour_type": "0",
+                            "flag_opened": "1",
+                            "attachments": [
+                                {
+                                    "filename": "eletricpan-on.png",
+                                    "attach_url": "http://ratify.helpdezk.cc/app/uploads/helpdezk/noteattachments/4.png"
+                                },
+                                {
+                                    "filename": "radiator-on.png",
+                                    "attach_url": "http://ratify.helpdezk.cc/app/uploads/helpdezk/noteattachments/5.png"
+                                },
+                                {
+                                    "filename": "iot-cisco.png",
+                                    "attach_url": "http://ratify.helpdezk.cc/app/uploads/helpdezk/noteattachments/3.png"
+                               }
+                               ]
+                        },
+                        {
+                            "note_description": "Solicitação Repassada para atendente Rogério Albandes",
+                            "idperson": "15",
+                            "person_name": "Roger Garcia Mendes",
+                            "ip_address": "181.220.0.209",
+                            "date": "2020-02-04 11:32:02",
+                            "date_fmtd": "02/04/2020 11:32 AM",
+                            "execution_date": "00/00/0000",
+                            "service_time": "0",
+                            "service_time_fmtd": "00h 00min 00s",
+                            "start_hour": "0",
+                            "finish_hour": "0",
+                            "callback": "0",
+                            "hour_type": "0",
+                            "flag_opened": "1",
+                            "attachments": []
+                        },
+                        {
+                            "note_description": "Solicitação Cadastrada",
+                            "idperson": "768",
+                            "person_name": "Comunicação ",
+                            "ip_address": "181.220.0.209",
+                            "date": "2020-02-04 11:10:05",
+                            "date_fmtd": "02/04/2020 11:10 AM",
+                            "execution_date": "00/00/0000",
+                            "service_time": "0",
+                            "service_time_fmtd": "00h 00min 00s",
+                            "start_hour": "0",
+                            "finish_hour": "0",
+                            "callback": "0",
+                            "hour_type": "0",
+                            "flag_opened": "0"
+                        }
                     ],
-                "notes": [
-                    {
-                        "note_description": "Solicitação Encerrada",
-                        "idperson": "768",
-                        "person_name": "Comunicação ",
-                        "ip_address": "181.220.0.209",
-                        "date": "2020-02-11 15:33:34",
-                        "date_fmtd": "02/11/2020 03:33 PM",
-                        "execution_date": "00/00/0000",
-                        "service_time": "0",
-                        "service_time_fmtd": null,
-                        "start_hour": "",
-                        "finish_hour": "",
-                        "callback": "0",
-                        "hour_type": "0",
-                        "flag_opened": "0",
-                        "attachments": []  
-                    },
-                    {
-                        "note_description": "Aguardando aprovação do usuário",
-                        "idperson": "18",
-                        "person_name": "Rogério da Costa Albandes",
-                        "ip_address": "181.220.0.209",
-                        "date": "2020-02-04 11:46:42",
-                        "date_fmtd": "02/04/2020 11:46 AM",
-                        "execution_date": "00/00/0000",
-                        "service_time": "0",
-                        "service_time_fmtd": "00h 00min 00s",
-                        "start_hour": "0",
-                        "finish_hour": "0",
-                        "callback": "0",
-                        "hour_type": "0",
-                        "flag_opened": "1",
-                        "attachments": []  
-                    },
-                    {
-                        "note_description": "Hello. Solved ! Regards",
-                        "idperson": "18",
-                        "person_name": "Rogério Albandes",
-                        "ip_address": "181.220.0.209",
-                        "date": "2020-02-04 11:45:43",
-                        "date_fmtd": "02/04/2020 11:45 AM",
-                        "execution_date": "02/04/2020",
-                        "service_time": "0.6",
-                        "service_time_fmtd": "00h 00min 36s",
-                        "start_hour": "11:45:06",
-                        "finish_hour": "11:45:42",
-                        "callback": "0",
-                        "hour_type": "0",
-                        "flag_opened": "1",
-                        "attachments": []
-                    },
-                    {
-                        "note_description": "Solicitação Assumida",
-                        "idperson": "18",
-                        "person_name": "Rogério Albandes",
-                        "ip_address": "181.220.0.209",
-                        "date": "2020-02-04 11:44:49",
-                        "date_fmtd": "02/04/2020 11:44 AM",
-                        "execution_date": "00/00/0000",
-                        "service_time": "0",
-                        "service_time_fmtd": "00h 00min 00s",
-                        "start_hour": "0",
-                        "finish_hour": "0",
-                        "callback": "0",
-                        "hour_type": "0",
-                        "flag_opened": "1",
-                        "attachments": [
+                    "evaluate": [
+                      {
+                        "question": "Do you approve the operators attendance?",
+                        "answers": [
                             {
-                                "filename": "eletricpan-on.png",
-                                "attach_url": "http://ratify.helpdezk.cc/app/uploads/helpdezk/noteattachments/4.png"
+                                "value": "A",
+                                "name": "Yes.",
+                                "icon": null,
+                                "checked": 1
                             },
                             {
-                                "filename": "radiator-on.png",
-                                "attach_url": "http://ratify.helpdezk.cc/app/uploads/helpdezk/noteattachments/5.png"
+                                "value": "N",
+                                "name": "No.",
+                                "icon": null,
+                                "checked": 0
                             },
                             {
-                                "filename": "iot-cisco.png",
-                                "attach_url": "http://ratify.helpdezk.cc/app/uploads/helpdezk/noteattachments/3.png"
-                           }
-                           ]
-                    },
-                    {
-                        "note_description": "Solicitação Repassada para atendente Rogério Albandes",
-                        "idperson": "15",
-                        "person_name": "Roger Garcia Mendes",
-                        "ip_address": "181.220.0.209",
-                        "date": "2020-02-04 11:32:02",
-                        "date_fmtd": "02/04/2020 11:32 AM",
-                        "execution_date": "00/00/0000",
-                        "service_time": "0",
-                        "service_time_fmtd": "00h 00min 00s",
-                        "start_hour": "0",
-                        "finish_hour": "0",
-                        "callback": "0",
-                        "hour_type": "0",
-                        "flag_opened": "1",
-                        "attachments": []
-                    },
-                    {
-                        "note_description": "Solicitação Cadastrada",
-                        "idperson": "768",
-                        "person_name": "Comunicação ",
-                        "ip_address": "181.220.0.209",
-                        "date": "2020-02-04 11:10:05",
-                        "date_fmtd": "02/04/2020 11:10 AM",
-                        "execution_date": "00/00/0000",
-                        "service_time": "0",
-                        "service_time_fmtd": "00h 00min 00s",
-                        "start_hour": "0",
-                        "finish_hour": "0",
-                        "callback": "0",
-                        "hour_type": "0",
-                        "flag_opened": "0"
-                    }
-                ],
-                "evaluate": [
-                  {
-                    "question": "Do you approve the operators attendance?",
-                    "answers": [
-                        {
-                            "value": "A",
-                            "name": "Yes.",
-                            "icon": null,
-                            "checked": 1
-                        },
-                        {
-                            "value": "N",
-                            "name": "No.",
-                            "icon": null,
-                            "checked": 0
-                        },
-                        {
-                            "value": "O",
-                            "name": "Yes, with observation.",
-                            "icon": null,
-                            "checked": 0
-                        }
-                    ]
-                  },
-                  {
-                    "question": "How would you rate the service provided by the analyst(s): ",
-                    "answers": [
-                        {
-                            "value": "2",
-                            "name": "Regular",
-                            "icon": "http://localhost/erick/app/uploads/icons/ico_regular.gif",
-                            "checked": "0"
-                        },
-                        {
-                            "value": "3",
-                            "name": "Good",
-                            "icon": "http://localhost/erick/app/uploads/icons/ico_bom.gif",
-                            "checked": "0"
-                        },
-                        {
-                            "value": "4",
-                            "name": "Great",
-                            "icon": "http://localhost/erick/app/uploads/icons/ico_otimo.gif",
-                            "checked": "0"
-                        }
-                    ] 
-                  }
-               ]
+                                "value": "O",
+                                "name": "Yes, with observation.",
+                                "icon": null,
+                                "checked": 0
+                            }
+                        ]
+                      },
+                      {
+                        "question": "How would you rate the service provided by the analyst(s): ",
+                        "answers": [
+                            {
+                                "value": "2",
+                                "name": "Regular",
+                                "icon": "http://localhost/erick/app/uploads/icons/ico_regular.gif",
+                                "checked": "0"
+                            },
+                            {
+                                "value": "3",
+                                "name": "Good",
+                                "icon": "http://localhost/erick/app/uploads/icons/ico_bom.gif",
+                                "checked": "0"
+                            },
+                            {
+                                "value": "4",
+                                "name": "Great",
+                                "icon": "http://localhost/erick/app/uploads/icons/ico_otimo.gif",
+                                "checked": "0"
+                            }
+                        ] 
+                      }
+                   ]
+                }
             }
         }
     ```
@@ -281,14 +283,17 @@
 
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND <br />
+  * **Code:** 200 <br />
     **Content:** 
     ```json5
     {
         "result": {
-            "error": "Error message."
+            "error": {
+                "code": "9999",
+                "message": "Error message"
+            }    
         }
-    }
+    } 
     ```
 
     Example:
@@ -296,7 +301,10 @@
     ```json5
     {
         "result": {
-            "error": "Invalid request code Id."
+            "error": {
+                "code": "0091",
+                "message": "Request not found."
+            }
         }
     }
     ```

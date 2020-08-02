@@ -40,7 +40,8 @@
 
     ```json
     {
-        "result": [
+        "result": {
+          "success": [
             {
                 "id": "58",
                 "name": "DNS Service Down",
@@ -57,20 +58,24 @@
                 "default": "0"    
             }
         ]
+      }
     }
     ```
     
 
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND <br />
+  * **Code:** 200 <br />
     **Content:** 
     ```json5
     {
         "result": {
-            "error": "Error message."
+            "error": {
+                "code": "9999",
+                "message": "Error message"
+            }    
         }
-    }
+    } 
     ```
 
     Example:
@@ -78,7 +83,10 @@
     ```json5
     {
         "result": {
-            "error": "Type ID not found."
+            "error": {
+                "code": "0061",
+                "message": "Type ID not found."
+            }
         }
     }
     ```

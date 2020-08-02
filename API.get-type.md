@@ -68,18 +68,24 @@
     ```json5
     {
         "result": {
-            "error": "Error message."
+            "error": {
+                "code": "9999",
+                "message": "Error message"
+            }    
         }
-    }
+    } 
     ```
 
     Example:
 
-    ```json5
-    {
-        "result": {
-            "error": "Area ID not found."
+  ```json5
+  {
+    "result": {
+        "error": {
+            "code": "0052",
+            "message": "Area ID not found."
         }
     }
-    ```
+  }
+  ```
   

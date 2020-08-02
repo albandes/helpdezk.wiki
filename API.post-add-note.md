@@ -54,27 +54,26 @@
 
     ```json
     {
-    "result": {
-        "success": {
-            "coderequest": "202005000010",
-            "expire": "05/05/2020 07:58 AM",
-            "incharge": "Comercial"
+        "result": {
+            "success":  "Note inserted successfuly."
         }
-    }
     }
     ```
     
 
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND <br />
+  * **Code:** 200 <br />
     **Content:** 
     ```json5
     {
         "result": {
-            "error": "Error message."
+            "error": {
+                "code": "9999",
+                "message": "Error message"
+            }    
         }
-    }
+    } 
     ```
 
     Example:
@@ -82,8 +81,12 @@
     ```json5
     {
         "result": {
-            "error": "Area ID not found."
+            "error": {
+                "code": "0116",
+                "message": "Error processing: Wrong base64."
+            }
         }
     }
     ```
+
   

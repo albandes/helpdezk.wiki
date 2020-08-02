@@ -63,7 +63,11 @@
     ```json
     {
         "result": {
-            "success": "Note inserted successfuly."
+            "success": {
+                "coderequest": "202007000022",
+                "expire": "08/04/2020 07:52 AM",
+                "incharge": "N1 - Helpdesk Interno"
+            }
         }
     }
     ```
@@ -71,14 +75,17 @@
 
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND <br />
+  * **Code:** 200 <br />
     **Content:** 
     ```json5
     {
         "result": {
-            "error": "Error message."
+            "error": {
+                "code": "9999",
+                "message": "Error message"
+            }    
         }
-    }
+    } 
     ```
 
     Example:
@@ -86,7 +93,10 @@
     ```json5
     {
         "result": {
-            "error": "Request not exist."
+            "error": {
+                "code": "0101",
+                "message": "Error processing save request."
+            }
         }
     }
     ```

@@ -75,7 +75,7 @@
     ```json
     {
       "result": {
-        "rows": {
+        "success": {
           "page": "1",
           "total_pages": 571,
           "records_per_page": "2",
@@ -110,14 +110,17 @@
 
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND <br />
+  * **Code:** 200 <br />
     **Content:** 
     ```json5
     {
         "result": {
-            "error": "Error message."
+            "error": {
+                "code": "9999",
+                "message": "Error message"
+            }    
         }
-    }
+    } 
     ```
 
     Example:
@@ -125,8 +128,10 @@
     ```json5
     {
         "result": {
-            "error": "Invalid stautus Id."
+            "error": {
+                "code": "0030",
+                "message": "Invalid token, user not loged."
+            }
         }
     }
     ```
-  

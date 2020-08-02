@@ -57,12 +57,15 @@
 
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND <br />
+  * **Code:** 200 <br />
     **Content:** 
     ```json5
     {
         "result": {
-            "error": "Error message."
+            "error": {
+                "code": "9999",
+                "message": "Error message"
+            }    
         }
     }
     ```
@@ -71,9 +74,12 @@
 
     ```json5
     {
-        "result": {
-            "error": "Username and password must be informed."
-        }
+      "result": {
+            "error": {
+                "code": "0007",
+                "message": "The username or password you entered is incorrect"
+            }
+      }
     }
     ```
   

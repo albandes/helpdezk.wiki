@@ -40,37 +40,42 @@
 
     ```json
     {
-        "result": [
-            {
+        "result": {
+           "success": [
+              {
                 "id": "479",
                 "name": "Fix the issue",
                 "default": "0"    
-            },
-            {
+              },
+              {
                 "id": "233",
                 "name": "Request engineering assistance",
                 "default": "0"    
-            },
-            {
+              },
+              {
                 "id": "491",
                 "name": "To evaluate",
                 "default": "1"    
-            }
+              }
         ]
+      }
     }
     ```
     
 
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND <br />
+  * **Code:** 200 <br />
     **Content:** 
     ```json5
     {
         "result": {
-            "error": "Error message."
+            "error": {
+                "code": "9999",
+                "message": "Error message"
+            }    
         }
-    }
+    } 
     ```
 
     Example:
@@ -78,7 +83,10 @@
     ```json5
     {
         "result": {
-            "error": "Item ID not found."
+            "error": {
+                "code": "0072",
+                "message": "Item ID not found."
+            }
         }
     }
     ```

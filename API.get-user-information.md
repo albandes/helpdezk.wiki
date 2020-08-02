@@ -47,6 +47,7 @@
     ```json
     {
         "result": {
+            "success": {
                 "id": "1061",
                 "name": "Demo Operator",
                 "email": "demo@helpdezk.cc",
@@ -58,6 +59,7 @@
                 "state": "Florida",
                 "state_abbr": "FL",
                 "country": "United States"
+            }
         }
     }
     ```
@@ -65,12 +67,15 @@
 
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND <br />
+  * **Code:** 200 <br />
     **Content:** 
     ```json5
     {
         "result": {
-            "error": "Error message."
+            "error": {
+                "code": "9999",
+                "message": "Error message"
+            }    
         }
     }
     ```
@@ -79,9 +84,12 @@
 
     ```json5
     {
-        "result": {
-            "error": "Invalid token, user not loged."
-        }
+      "result": {
+            "error": {
+                "code": "0020",
+                "message": "Invalid token, user not loged."
+            }
+      }
     }
     ```
   
